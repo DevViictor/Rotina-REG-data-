@@ -42,7 +42,7 @@ def visualizar_registros():
             "Denise_Parque",
             "Adrielle"],
 
-    "CARTEIRA FELIPE": [
+    "CARTEIRA CHRYS": [
           
             "Max",
             "Denise",
@@ -61,7 +61,7 @@ def visualizar_registros():
             "Sara",
             "Rafael"],
 
-    "CARTEIRA CHRYS": [
+    "CARTEIRA FEIRA": [
             
             "Camyla",
             "Bruno",
