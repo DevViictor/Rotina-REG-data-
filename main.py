@@ -30,7 +30,7 @@ from Lojas.Ferias.ssa_ferias import ferias_ssa1,ferias_ssa2
 from Lojas.Ferias.parque_ferias import ferias_parque
 from Lojas.Ferias.davila_ferias import ferias_davila
 from Lojas.Ferias.itinerante_ferias import ferias_itinerantes
-
+from Lojas.Juliana.JulianaTeste import juliana
 
 st.sidebar.image("image/Image (2).png")
 
@@ -180,8 +180,11 @@ def run_navigation():
     #Itinerantes
     Ferias_itinerantes = st.Page(ferias_itinerantes, title="R.E.G - FÉRIAS")
 
+    #Juliana
+    Juliana_teste = st.Page(juliana, title="R.E.G - Teste")
+
     # Menus por role
-    if role == "Victor":
+    if role in ["Victor","Juliana"]:
 
         menu = {
             "R.E.G": [
@@ -602,6 +605,36 @@ def run_navigation():
                 Ferias_itinerantes
             ]
         }
+
+    if role == "JulianaLoja":
+
+        menu = {
+            "R.E.G (Juliana)": [
+                Juliana_teste
+                
+            ]
+        }
+
+        menu2 = {
+            "R.E.G (Danilo)": [
+                
+
+            ]
+        }
+
+        menu3 = {
+            "R.E.G (Lázaro)": [
+                
+            ]
+        }
+
+        menu4 = {
+            "REGISTRAR FÉRIAS": [
+                
+            ]
+        }
+
+        
 
     # Criar navegação
     
