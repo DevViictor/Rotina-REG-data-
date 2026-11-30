@@ -9,13 +9,13 @@ from Lojas.Iguatemi.iguatemi2 import tarefas_diego,tarefas_andressa
 from Lojas.Nort.Nort import tarefas_jairo, tarefas_wanderlei
 from Lojas.Salvador.Salvador1 import tarefas_francisca,tarefas_mercia,tarefas_vinicius
 from Lojas.Salvador.Salvador2 import tarefas_mailan,tarefas_vitor
-from Lojas.Bela.Bela import tarefas_marcus,tarefas_crislaine
+from Lojas.Barra.Bela.Bela import tarefas_marcus,tarefas_crislaine
 from Lojas.Paralela.paralela import tarefas_vanessa,tarefas_neide
 from Lojas.Parque.parque import tarefas_adrielle,tarefas_deniseP
 from Lojas.Davilla.davilla import tarefas_maise
 from Lojas.Lapa.lapa import tarefas_rafael,tarefas_sara
 from Lojas.Piedade.piedade import tarefas_diegoP,tarefas_marcusp
-from Lojas.Barra.Barra import tarefas_alana,tarefas_carol,tarefas_igor
+from Lojas.Barra.Barra import tarefas_luanna,tarefas_alessandro,tarefas_tiago,tarefas_natalia
 from Lojas.Boulevard.boulevard  import tarefas_bruno,tarefas_camyla,tarefas_gilvania
 from Lojas.Itinerante.itinerantes import tarefas_lazaro,tarefas_lee,tarefas_danilo
 from Lojas.Ferias.iguatemi_ferias import ferias_iguatemi1,ferias_iguatemi2
@@ -137,9 +137,9 @@ def run_navigation():
     Tarefas_diegop = st.Page(tarefas_diegoP, title="Tarefas")
     Tarefas_marcusp = st.Page(tarefas_marcusp, title="Tarefas")
 
-    Tarefas_carol = st.Page(tarefas_carol, title="Tarefas")
-    Tarefas_alana = st.Page(tarefas_alana, title="Tarefas")
-    Tarefas_igor = st.Page(tarefas_igor, title="Tarefas")
+    Tarefas_carol = st.Page(tarefas_luanna, title="Tarefas")
+    Tarefas_alana = st.Page(tarefas_alessandro, title="Tarefas")
+    Tarefas_igor = st.Page(tarefas_tiago, title="Tarefas")
 
     #Carteira chrys
 
@@ -172,7 +172,7 @@ def run_navigation():
     #Carteira John
     Ferias_piedade = st.Page(ferias_piedade, title="R.E.G - FÉRIAS")
     Ferias_lapa = st.Page(ferias_lapa, title="R.E.G - FÉRIAS") 
-    Ferias_barra = st.Page(ferias_barra, title="R.E.G - FÉRIAS") 
+    Tarefas_natalia = st.Page(tarefas_natalia, title="R.E.G - Tarefas") 
     
     #Carteira Chrys
     Ferias_boulevard = st.Page(ferias_boulevard, title="R.E.G - FÉRIAS")
@@ -523,14 +523,14 @@ def run_navigation():
     if role == "Barra":
 
         menu = {
-            "R.E.G (Carol)": [
+            "R.E.G LUANNA COLLARES": [
                 Tarefas_carol
                 
             ]
         }
 
         menu2 = {
-            "R.E.G (Alana)": [
+            "R.E.G ALESSANDRO CORREIA": [
                 Tarefas_alana
 
 
@@ -539,14 +539,14 @@ def run_navigation():
         }
 
         menu3 = {
-            "R.E.G (Igor)": [
+            "R.E.G TIAGO OLIVEIRA": [
                 Tarefas_igor
             ]
         }
 
         menu4 = {
-            "REGISTRAR FÉRIAS": [
-                Ferias_barra
+            "R.E.G. NATALIA VIEIRA SOUSA": [
+                Tarefas_natalia
             ]
         }
     

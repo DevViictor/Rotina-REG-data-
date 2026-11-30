@@ -22,25 +22,14 @@ def visualizar_registros():
     #lista de dicionarios , separados por carteira e seus recpetivos gls
     carteiras = {
          
-    "TODOS": [
+      
+    "GVS": [
           
-            ""],
-
-         
-    "CARTEIRA FABIANA": [
-          
-            "Mércia",
-            "Francisca",
-            "Vinicius",
-            "Vitor",
-            "Mailan",
-            "Danilo",
-            "Vanessa",
-            "Crislaine",
-            "Neide",
-            "Maise",
-            "Denise_Parque",
-            "Adrielle"],
+            "LUANNA COLLARES",
+            "ALESSANDRO CORREIA",
+            "TIAGO OLIVEIRA",
+            "NATALIA VIEIRA SOUSA",
+        ],
 
     "CARTEIRA CHRYS": [
           

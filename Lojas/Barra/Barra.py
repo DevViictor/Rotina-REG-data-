@@ -6,7 +6,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 from data.db import registrar_folga
 
-def tarefas_carol():
+def tarefas_luanna():
     
     #configuração de pagina
 
@@ -21,13 +21,13 @@ def tarefas_carol():
             st.image(image_logo)
     
     with cola:
-            st.title("📝 R.E.G - Carol")
+            st.title("📝 R.E.G - LUANNA COLLARES")
 
     menu = st.sidebar.radio(
          "Menu",
          ["Tarefas","Registros"])
     
-    op = ["","GLS(ABERTURA)","GLS(INTERMEDIO)","GLS(FECHAMENTO)"]
+    op = ["GLS(ABERTURA)"]
     
     if menu == "Tarefas":
         
@@ -115,8 +115,8 @@ def tarefas_carol():
                     row["titulo"],
                     row["descricao"],
                     row["gl"],
-                    "Carol",
-                    "BARRA",
+                    "LUANNA COLLARES",
+                    "GV",
                     data_atual,        
                     hora_atual,
                     row["observacao"]               
@@ -151,8 +151,8 @@ def tarefas_carol():
 
                 data_atual = agora.date()
                 
-                gl = "Carol"
-                loja= "BARRA"
+                gl = "LUANNA COLLARES"
+                loja= "GV"
                 data = data_atual
 
                 registrar_folga(gl,loja,data)
@@ -197,7 +197,7 @@ def tarefas_carol():
         data_fim = pd.to_datetime(data_fim)
 
         df_periodo = dfr[
-        (dfr["gl"] == "Carol") &
+        (dfr["gl"] == "LUANNA COLLARES") &
         (dfr["data"] >= data_inicio) &
         (dfr["data"] <= data_fim)
         ].copy()
@@ -210,7 +210,7 @@ def tarefas_carol():
             st.dataframe(df_periodo)
     
 
-def tarefas_alana():
+def tarefas_alessandro():
        #configuração de pagina
 
     icon = Image.open("image/vivo.png")
@@ -224,14 +224,14 @@ def tarefas_alana():
             st.image(image_logo)
 
     with cola:
-            st.title("📝 R.E.G - Alana")
+            st.title("📝 R.E.G - ALESSANDRO CORREIA")
 
    
     menu = st.sidebar.radio(
          "Menu",
          ["Tarefas","Registros"])
     
-    op = ["","GLS(ABERTURA)","GLS(INTERMEDIO)","GLS(FECHAMENTO)"]
+    op = ["GLS(ABERTURA)"]
     
     if menu == "Tarefas":
         
@@ -319,8 +319,8 @@ def tarefas_alana():
                     row["titulo"],
                     row["descricao"],
                     row["gl"],
-                    "Alana",
-                    "BARRA",
+                    "ALESSANDRO CORREIA",
+                    "GV",
                     data_atual,        
                     hora_atual,
                     row["observacao"]               
@@ -355,8 +355,8 @@ def tarefas_alana():
 
                 data_atual = agora.date()
                 
-                gl = "Alana"
-                loja= "BARRA"
+                gl = "ALESSANDRO CORREIA"
+                loja= "GV"
                 data = data_atual
 
                 registrar_folga(gl,loja,data)
@@ -401,7 +401,7 @@ def tarefas_alana():
         data_fim = pd.to_datetime(data_fim)
 
         df_periodo = dfr[
-        (dfr["gl"] == "Alana") &
+        (dfr["gl"] == "ALESSANDRO CORREIA") &
         (dfr["data"] >= data_inicio) &
         (dfr["data"] <= data_fim)
         ].copy()
@@ -416,7 +416,7 @@ def tarefas_alana():
              
 
 
-def tarefas_igor():
+def tarefas_tiago():
        #configuração de pagina
 
     icon = Image.open("image/vivo.png")
@@ -430,14 +430,14 @@ def tarefas_igor():
             st.image(image_logo)
 
     with cola:
-            st.title("📝 R.E.G - Igor")
+            st.title("📝 R.E.G - TIAGO OLIVEIRA")
 
     
     menu = st.sidebar.radio(
          "Menu",
          ["Tarefas","Registros"])
     
-    op = ["","GLS(ABERTURA)","GLS(INTERMEDIO)","GLS(FECHAMENTO)"]
+    op = ["GLS(ABERTURA)"]
     
     if menu == "Tarefas":
         
@@ -525,8 +525,8 @@ def tarefas_igor():
                     row["titulo"],
                     row["descricao"],
                     row["gl"],
-                    "Igor",
-                    "BARRA",
+                    "TIAGO OLIVEIRA",
+                    "GV",
                     data_atual,        
                     hora_atual,
                     row["observacao"]               
@@ -561,8 +561,8 @@ def tarefas_igor():
 
                 data_atual = agora.date()
                 
-                gl = "Igor"
-                loja= "BARRA"
+                gl = "TIAGO OLIVEIRA"
+                loja= "GV"
                 data = data_atual
 
                 registrar_folga(gl,loja,data)
@@ -607,7 +607,7 @@ def tarefas_igor():
         data_fim = pd.to_datetime(data_fim)
 
         df_periodo = dfr[
-        (dfr["gl"] == "Igor") &
+        (dfr["gl"] == "TIAGO OLIVEIRA") &
         (dfr["data"] >= data_inicio) &
         (dfr["data"] <= data_fim)
         ].copy()
@@ -618,6 +618,211 @@ def tarefas_igor():
             st.info("Não existem registros para o período selecionado.")
         else:
             st.dataframe(df_periodo)
-     
+
+
+
+
+def tarefas_natalia():
+       #configuração de pagina
+
+    icon = Image.open("image/vivo.png")
+    st.set_page_config(page_title="Registros", page_icon=icon, layout="wide")
+
+    image_logo = Image.open("image/Image (2).png")
+
+    cola, colb, colc = st.columns([4,1,1])
+
+    with colc:
+            st.image(image_logo)
+
+    with cola:
+            st.title("📝 R.E.G - NATALIA VIEIRA SOUSA")
+
+   
+    menu = st.sidebar.radio(
+         "Menu",
+         ["Tarefas","Registros"])
+    
+    op = ["GLS(ABERTURA)"]
+    
+    if menu == "Tarefas":
+        
+        st.subheader("Painel de tarefas")
+
+        #Dados da tarefa 
+        @st.cache_data(ttl=60)
+        def carregar_dados():
+            conn = conexao()
+
+            sql = """ SELECT * FROM tarefas""" 
+
+            df = pd.read_sql(sql,conn)
+
+            conn.close()
+            return df
+        
+        #Dados dos registros 
+
+        periodo_gl = st.sidebar.selectbox("Selecione o periodo",op)
+    
+        df= carregar_dados()
+
+        df_abertura = df[df["gl"] == periodo_gl].copy()
+
+        if df_abertura.empty:
+            st.info("Selecione o periodo de tarefas desejado")
+
+        df_abertura["registrar"] = False
+        df_abertura["observacao"] = ""
+
+        editado = st.data_editor(
+            
+        df_abertura,
+
+        hide_index=True,
+
+        use_container_width=True,
+
+        column_config={
+            "registrar": st.column_config.CheckboxColumn("registrar"),
+            "observacao": st.column_config.TextColumn(
+                "observação",
+                help="Digite uma observação se necessário"
+            )
+            
+        },
+        disabled=df_abertura.columns.drop(["registrar","observacao"])
+    )
+        
+
+        def registrar_tarefas(df_selecionado):
+
+            FUSO_BR = ZoneInfo("America/Sao_Paulo")
+
+            agora = datetime.now(FUSO_BR)
+
+            data_atual = agora.date()
+            hora_atual = agora.time().replace(microsecond=0)
+
+
+            conn = conexao()
+            cursor = conn.cursor()
+
+            sql = """
+                INSERT INTO registros (
+                
+                titulo,
+                descricao,
+                periodo,
+                gl,
+                loja,
+                data,
+                hora,
+                observacao
+                )
+                VALUES (%s,%s,%s,%s,%s,%s,%s,%s)
+                ON CONFLICT ON CONSTRAINT unique_registro DO NOTHING
+                """
+            
+            for _, row in df_selecionado.iterrows():
+                
+                cursor.execute(sql, (
+                    
+                    row["titulo"],
+                    row["descricao"],
+                    row["gl"],
+                    "NATALIA VIEIRA SOUSA",
+                    "GV",
+                    data_atual,        
+                    hora_atual,
+                    row["observacao"]               
+                ))
+                
+            
+            conn.commit()
+            conn.close()
+
+
+        col1,col2 = st.columns(2)
+
+        with col1:
+            if st.button("📌 Registrar tarefas"):
+
+                selecionados = editado[editado["registrar"] == True]
+
+                if selecionados.empty:
+                    st.warning("⚠️ Nenhuma tarefa selecionada")
+                else:
+                    registrar_tarefas(selecionados)
+                    st.success("✅ Tarefas registradas com sucesso!")
+                st.cache_data.clear()
+                st.rerun()
+
+
+        with col2:
+            if st.button("Registrar folga"):
+                FUSO_BR = ZoneInfo("America/Sao_Paulo")
+
+                agora = datetime.now(FUSO_BR)
+
+                data_atual = agora.date()
+                
+                gl = "NATALIA VIEIRA SOUSA"
+                loja= "GV"
+                data = data_atual
+
+                registrar_folga(gl,loja,data)
+                st.success("Folga registrada ✅")
+        
+        
+    
+    if menu == "Registros":
+
+        @st.cache_data(ttl=60)
+        def carregar_registros():
+            conn = conexao()
+
+            sql = """ SELECT id,titulo,gl,hora,data FROM registros""" 
+
+            dfr = pd.read_sql(sql,conn)
+            dfr["data"] = pd.to_datetime(dfr["data"])
+            conn.close()
+            return dfr
+        
+        dfr = carregar_registros()
+
+        st.subheader("Tarefas concluídas")
+
+        periodo = st.date_input(
+        "Selecione o período",
+        value=(
+            dfr["data"].max().date(),
+            dfr["data"].max().date()
+        )
+    ) 
+        
+        #aviso para seleioncar os periodos
+        if not isinstance(periodo, tuple) or len(periodo) != 2:
+            st.warning("⚠️ Selecione um período com data inicial e final.")
+            st.stop()
+        
+        #filtrod de data
+        data_inicio, data_fim = periodo
+            
+        data_inicio = pd.to_datetime(data_inicio)
+        data_fim = pd.to_datetime(data_fim)
+
+        df_periodo = dfr[
+        (dfr["gl"] == "ALESSANDRO CORREIA") &
+        (dfr["data"] >= data_inicio) &
+        (dfr["data"] <= data_fim)
+        ].copy()
+
+    
+    
+        if df_periodo.empty:
+            st.info("Não existem registros para o período selecionado.")
+        else:
+            st.dataframe(df_periodo)
              
 

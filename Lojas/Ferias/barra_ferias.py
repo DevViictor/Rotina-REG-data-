@@ -24,8 +24,8 @@ def ferias_barra():
 
     with st.form("Férias"):
 
-        gl = ["","Igor","Carol","Alana"]
-        loja = ["BARRA"]
+        gl = ["","LUANNA COLLARES","ALESSANDRO CORREIRA","TIAGO OLIVERIA","NATALIA VIEIRA SOUSA"]
+        loja = ["GV"]
 
         col1,col2 = st.columns(2)
 
