@@ -15,7 +15,7 @@ def criar_tarefa():
     
 
     # --- HEADER / LOGO ---
-    image_logo = Image.open("image/Image (2).png")
+    image_logo = Image.open("image/dfimage2.png")
     cola, colb, colc = st.columns([4, 1, 1])
 
     with colc:

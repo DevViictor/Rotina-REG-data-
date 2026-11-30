@@ -9,7 +9,7 @@ def modelos_prontos():
     icon = Image.open("image/vivo.png")
     st.set_page_config(page_title="Tarefas", page_icon=icon, layout="wide")
 
-    image_logo = Image.open("image/Image (2).png")
+    image_logo = Image.open("image/dfimage2.png")
 
     cola, colb, colc = st.columns([4,1,1])
 

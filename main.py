@@ -32,7 +32,7 @@ from Lojas.Ferias.davila_ferias import ferias_davila
 from Lojas.Ferias.itinerante_ferias import ferias_itinerantes
 from Lojas.Juliana.JulianaTeste import juliana
 
-st.sidebar.image("image/Image (2).png")
+st.sidebar.image("image/dfimage2.png")
 
 icon = Image.open("image/vivo.png")
 
