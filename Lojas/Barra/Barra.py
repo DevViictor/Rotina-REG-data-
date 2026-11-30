@@ -17,8 +17,7 @@ def tarefas_luanna():
 
     cola, colb, colc = st.columns([4,1,1])
 
-    with colc:
-            st.image(image_logo)
+    
     
     with cola:
             st.title("📝 R.E.G - LUANNA COLLARES")
@@ -220,8 +219,8 @@ def tarefas_alessandro():
 
     cola, colb, colc = st.columns([4,1,1])
 
-    with colc:
-            st.image(image_logo)
+
+         
 
     with cola:
             st.title("📝 R.E.G - ALESSANDRO CORREIA")
@@ -426,8 +425,7 @@ def tarefas_tiago():
 
     cola, colb, colc = st.columns([4,1,1])
 
-    with colc:
-            st.image(image_logo)
+   
 
     with cola:
             st.title("📝 R.E.G - TIAGO OLIVEIRA")
@@ -632,8 +630,6 @@ def tarefas_natalia():
 
     cola, colb, colc = st.columns([4,1,1])
 
-    with colc:
-            st.image(image_logo)
 
     with cola:
             st.title("📝 R.E.G - NATALIA VIEIRA SOUSA")

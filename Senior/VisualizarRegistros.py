@@ -13,8 +13,7 @@ def visualizar_registros():
 
     cola, colb, colc = st.columns([4,1,1])
 
-    with colc:
-            st.image(image_logo)
+   
 
     with cola:
             st.title("R.E.G - RELATÓRIOS")

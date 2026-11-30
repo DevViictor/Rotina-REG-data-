@@ -18,8 +18,7 @@ def criar_tarefa():
     image_logo = Image.open("image/dfimage2.png")
     cola, colb, colc = st.columns([4, 1, 1])
 
-    with colc:
-        st.image(image_logo)
+    
 
     with cola:
         st.header("R.E.G - Rotina de Eficiência Gerencial")
