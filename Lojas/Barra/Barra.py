@@ -26,7 +26,7 @@ def tarefas_luanna():
          "Menu",
          ["Tarefas","Registros"])
     
-    op = ["GLS(ABERTURA)"]
+    op = ["GVS"]
     
     if menu == "Tarefas":
         
@@ -230,7 +230,7 @@ def tarefas_alessandro():
          "Menu",
          ["Tarefas","Registros"])
     
-    op = ["GLS(ABERTURA)"]
+    op = ["GVS"]
     
     if menu == "Tarefas":
         
@@ -435,7 +435,7 @@ def tarefas_tiago():
          "Menu",
          ["Tarefas","Registros"])
     
-    op = ["GLS(ABERTURA)"]
+    op = ["GVS"]
     
     if menu == "Tarefas":
         
@@ -639,7 +639,7 @@ def tarefas_natalia():
          "Menu",
          ["Tarefas","Registros"])
     
-    op = ["GLS(ABERTURA)"]
+    op = ["GVS"]
     
     if menu == "Tarefas":
         

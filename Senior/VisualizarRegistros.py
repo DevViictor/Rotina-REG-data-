@@ -23,44 +23,12 @@ def visualizar_registros():
          
       
     "GVS": [
-          
             "LUANNA COLLARES",
             "ALESSANDRO CORREIA",
             "TIAGO OLIVEIRA",
             "NATALIA VIEIRA SOUSA",
         ],
 
-    "CARTEIRA CHRYS": [
-          
-            "Max",
-            "Denise",
-            "Andressa",
-            "Diego",
-            "Jairo",
-            "Wanderlei"],
-
-    "CARTEIRA JHON": [
-          
-            "Igor",
-            "Carol",
-            "Alana",
-            "Diego",
-            "Marcus",
-            "Sara",
-            "Rafael"],
-
-    "CARTEIRA FEIRA": [
-            
-            "Camyla",
-            "Bruno",
-            "Gilvania"],
-
-    "ITINERANTES": [
-          
-            "Lee",
-            "Lázaro",
-            "Marcus"
-    ]
     
  }
     

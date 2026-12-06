@@ -47,7 +47,7 @@ def criar_tarefa():
 
     with st.form("Tarefas"):
 
-        selecãop = ["","GLS(ABERTURA)","GLS(INTERMEDIO)","GLS(FECHAMENTO)","ITINERANTES"]
+        selecãop = ["","GVS"]
     
         periodo = st.selectbox("Selecione o periodo : ",selecãop)                           
 
